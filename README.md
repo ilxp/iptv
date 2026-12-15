@@ -2,23 +2,18 @@
 TXT格式不含台标。
 M3U配置peg和台标!
 
-diyp，影视仓请使用txt格式。mytv，酷9请使用m3u或者txt。其余播放器没有测试，自己试吧。
-
-# M3U格式加速地址
-*ipv4地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv4.m3u)
-* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv4.m3u)
-
-*ipv6地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv6.m3u)
-* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv6.m3u)
+# M3U加速地址
+* [国内加速1](https://gcore.jsdelivr.net/gh/kimwang1978/collect-txt@main/bbxx365.m3u)
+* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.m3u)
 
 # TXT格式加速地址
+* [国内加速1](https://gcore.jsdelivr.net/gh/kimwang1978/collect-txt@main/bbxx365.txt)
+* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.txt)
 
-*ipv4地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv4.txt)
-* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv4.txt)
+# 浙江网通
+* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/zju.txt)
+* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/zju.txt)
 
-*ipv6地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv6.txt)
-* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv6.txt)
+# xxx人
+* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/xxx.txt)
+* [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/xxx.txt)
