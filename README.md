@@ -6,7 +6,7 @@ M3U配置peg和台标!
 * [国内加速1](https://gcore.jsdelivr.net/gh/kimwang1978/collect-txt@main/bbxx365.m3u)
 * [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.m3u)
 
-# TXT格式加速地址
+# TXT加速地址
 * [国内加速1](https://gcore.jsdelivr.net/gh/kimwang1978/collect-txt@main/bbxx365.txt)
 * [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.txt)
 
