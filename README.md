@@ -6,19 +6,19 @@ diyp，影视仓请使用txt格式。mytv，酷9请使用m3u或者txt。其余�
 
 # M3U格式加速地址
 *ipv4地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv/main/ipv4.m3u)
+* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv4.m3u)
 * [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv4.m3u)
 
 *ipv6地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv/main/ipv6.m3u)
+* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv6.m3u)
 * [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv6.m3u)
 
 # TXT格式加速地址
 
 *ipv4地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv/main/ipv4.txt)
+* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv4.txt)
 * [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv4.txt)
 
 *ipv6地址：
-* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv/main/ipv6.txt)
+* [国内加速1](https://gcore.jsdelivr.net/gh/ilxp/iptv@main/ipv6.txt)
 * [国内加速2](https://gh-proxy.com/https://raw.githubusercontent.com/ilxp/iptv/main/ipv6.txt)
